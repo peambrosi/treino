@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Força</title>
+<meta name="description" content="Registro de treinos de força">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://*.googleapis.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#0A0A0A">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Força">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone-192.png">
+<link rel="apple-touch-icon" href="icone-apple.png">
+<link rel="stylesheet" href="style.css">
+<link rel="modulepreload" href="nucleo.js"><link rel="modulepreload" href="dados.js"><link rel="modulepreload" href="graficos.js">
+</head>
+<body>
+<main id="tela"><noscript>Ative o JavaScript para usar o app.</noscript></main>
+<div id="descanso" role="timer" hidden><i id="d-barra"></i><div><small>Descanso</small><b id="d-tempo"></b></div><span id="d-prox"></span><button data-a="pararDescanso">Pular</button></div>
+<div id="aviso" role="status" hidden></div>
+<nav id="menu" aria-label="Principal"></nav>
+<dialog id="folha"></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
